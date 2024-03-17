@@ -36,8 +36,12 @@ Welcome to the 7376211CS310 wiki! SWATHY B(CSE)
 ![image](https://github.com/Swathy-Baskaran2003/7376211CS310/assets/163709148/87ba2710-57ed-4a22-a896-44d128a58d0d)
 ![image](https://github.com/Swathy-Baskaran2003/7376211CS310/assets/163709148/b2157ec4-ad4d-40b6-960e-a81f7962e1a7)
 ![image](https://github.com/Swathy-Baskaran2003/7376211CS310/assets/163709148/4c448ff7-2045-4cc5-b0a1-e87fbc5bcf2c)
+-----------------------------------------------------------------------------------------------------------------------------------------------------
+**PUSHING THE REPOSITORY INTO GITHUB USING COMMANDS**
+------------------------------------------------------------------------------------------------------------------------------------------------------
 
-
+code:
+![image](https://github.com/Swathy-Baskaran2003/7376211CS310/assets/163709148/0001b2cd-dde9-4eb4-acca-8c6ecf64557a)
 
 
 
