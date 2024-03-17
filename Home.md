@@ -35,6 +35,8 @@ Welcome to the 7376211CS310 wiki! SWATHY B(CSE)
 3. customizing the code by creating more api
 ![image](https://github.com/Swathy-Baskaran2003/7376211CS310/assets/163709148/87ba2710-57ed-4a22-a896-44d128a58d0d)
 ![image](https://github.com/Swathy-Baskaran2003/7376211CS310/assets/163709148/b2157ec4-ad4d-40b6-960e-a81f7962e1a7)
+![image](https://github.com/Swathy-Baskaran2003/7376211CS310/assets/163709148/4c448ff7-2045-4cc5-b0a1-e87fbc5bcf2c)
+
 
 
 
