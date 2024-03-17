@@ -41,8 +41,12 @@ Welcome to the 7376211CS310 wiki! SWATHY B(CSE)
 ----------------------------------------------------------------------------------------------------------------------------------------------------
 
 ![image](https://github.com/Swathy-Baskaran2003/7376211CS310/assets/163709148/36d342d5-48bb-41b0-bb6b-e88a1d1962dc)
+ 
+In the above image the docker image size should be high so we need to reduce its size so we are using multistaging
 
 ![image](https://github.com/Swathy-Baskaran2003/7376211CS310/assets/163709148/4f292789-6d21-43b3-8c82-6527995669da)
+
+In above image we can see that the size of the image is reduced 
 
 ![image](https://github.com/Swathy-Baskaran2003/7376211CS310/assets/163709148/ff52f514-a496-418c-8336-dbe925f376dd)
 
